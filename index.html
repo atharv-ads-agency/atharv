@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=560">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAJA BHAI - Cricket Updates</title>
 
 <!-- Meta Pixel Code -->
@@ -63,6 +63,12 @@ hr{border:0;border-top:1px dashed #334155;margin:47px 0 40px}
 </main>
 
 <script>
+function fit(){
+  document.querySelector('.card').style.zoom = Math.min(1, document.documentElement.clientWidth / 560);
+}
+fit();
+window.addEventListener('resize', fit);
+
 var s = 10, el = document.getElementById('sec');
 var t = setInterval(function(){
   el.textContent = --s + 's';
